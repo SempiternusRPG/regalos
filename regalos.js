@@ -249,6 +249,7 @@
 {nombre:"Pistola",precio:300,imagen:"https://i.postimg.cc/05H1PLV1/gun.png",sector:"Objetos"},
 {nombre:"Vaso de vidrio con tapa",precio:100,imagen:"https://i.imgur.com/5LMVe94.png",sector:"Objetos"},
 {nombre:"Petaca",precio:150,imagen:"https://i.postimg.cc/gJ3fHjgh/Petaca.png",sector:"Objetos"},
+{nombre:"Corn Dolly",precio:100,imagen:"https://i.imgur.com/i5ZYlIV.png",sector:"Objetos"},
 
 
 {nombre:"Auto",precio:1000,imagen:"https://i.postimg.cc/prB6y42c/3.png",sector:"Movilidad"},
