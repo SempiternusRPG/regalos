@@ -36,6 +36,9 @@
 {nombre:"Donas",precio:50,imagen:"https://2img.net/i.imgur.com/mifmPd5.png",sector:"Alimentos"},
 {nombre:"Algodón de azúcar",precio:50,imagen:"https://i.postimg.cc/qvYSfyY5/algodon.png",sector:"Alimentos"},
 {nombre:"Palomitas de maíz",precio:50,imagen:"https://i.postimg.cc/ZnTDPcB0/paloimitas.png",sector:"Alimentos"},
+{nombre:"Panqueques",precio:100,imagen:"https://i.imgur.com/JJc7RtS.png",sector:"Alimentos"},
+{nombre:"Galletas en forma de corazón",precio:150,imagen:"   https://i.imgur.com/hsRxWmm.png",sector:"Alimentos"},
+
 
 {nombre:"Zumo",precio:50,imagen:"https://2img.net/i.imgur.com/XupzqnT.png",sector:"Bebidas"},
 {nombre:"Cerveza",precio:100,imagen:"https://2img.net/i.imgur.com/GRq45gk.png",sector:"Bebidas"},
@@ -62,6 +65,7 @@
 {nombre:"Piña colada",precio:100,imagen:"https://i.postimg.cc/PpqQ09WW/Pina-colada.png",sector:"Bebidas"},
 {nombre:"Té de burbujas",precio:100,imagen:"https://2img.net/i.imgur.com/ncTP0xx.png",sector:"Bebidas"},
 {nombre:"Refresco",precio:50,imagen:"https://i.postimg.cc/FzDCTL3C/refresco.png",sector:"Bebidas"},
+{nombre:"Soju",precio:100,imagen:"https://i.imgur.com/F4aVAOo.png",sector:"Bebidas"},
 
 {nombre:"Ticket de avión",precio:300,imagen:"https://2img.net/i.imgur.com/hCTn9aY.png",sector:"entretenimiento"},
 {nombre:"Paseo en barco",precio:300,imagen:"https://2img.net/i.imgur.com/kDcfpRv.png",sector:"entretenimiento"},
@@ -131,6 +135,7 @@
 {nombre:"Chaleco",imagen:"https://i.postimg.cc/YvCp7fHZ/image.png",precio:100,sector:"Moda"},
 {nombre:"Sudadera",imagen:"https://i.postimg.cc/vgFF45JF/image.png",precio:50,sector:"Moda"},
 {nombre:"Mochila escolar",imagen:"https://i.postimg.cc/4HvJfWyM/image.png",precio:50,sector:"Moda"},
+{nombre:"Anillos de compromiso",imagen:"https://i.imgur.com/qCCC9uF.png",precio:200,sector:"Moda"},
 {nombre:"Anillos de matrimonio",imagen:"https://2img.net/i.imgur.com/jhyWIKG.png",precio:400,sector:"Moda"},
 {nombre:"Lusekofte",imagen:"https://i.postimg.cc/R6kYZtxn/lusekofte.png",precio:100,sector:"Moda"},
 {nombre:"Botas de nieve",imagen:"https://i.postimg.cc/HJjv0zpk/Botasdenieve.png",precio:100,sector:"Moda"},
@@ -410,7 +415,7 @@
 {nombre:"Lentilla de color",precio:150,imagen:"https://i.postimg.cc/WhN4NqNk/Lentillas-de-color.png",sector:"Halloween"},
 {nombre:"Antifaz",precio:50,imagen:"https://i.postimg.cc/MXDWFZ7q/Antifaz.png",sector:"Halloween"},
 {nombre:"Disfraz precario",precio:50,imagen:"https://i.postimg.cc/LqLSBm4P/Disfraz-precario.png",sector:"Halloween"},
-
+{nombre:"Zombie de felpa",precio:100,imagen:"https://i.imgur.com/HSUxWx6.png",sector:"Halloween"},
 
 
 {nombre:"Peluche de felpa gigante",precio:400,imagen:"https://i.postimg.cc/jqJ22150/image.png",sector:"Sanvalentín"},
