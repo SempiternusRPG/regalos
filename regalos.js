@@ -391,7 +391,7 @@
 {nombre:"Nisse",precio:50,imagen:"https://i.imgur.com/afYF3v2.png",sector:"Navidad"},
 {nombre:"Julestjerne",precio:50,imagen:"https://i.imgur.com/YVGyrU9.png",sector:"Navidad"},
 {nombre:"Carbón",precio:50,imagen:"https://i.imgur.com/CqXgNWM.png",sector:"Navidad"},
-{nombre:"Carbón",precio:150,imagen:"https://i.imgur.com/N3A9UQC.png",sector:"Navidad"},
+{nombre:"Entrada a Pepperkakebyen",precio:150,imagen:"https://i.imgur.com/N3A9UQC.png",sector:"Navidad"},
 {nombre:"Ticket para el Fløibanen nocturno",precio:200,imagen:"https://i.imgur.com/YoBYWu7.png",sector:"Navidad"},
 
 {nombre:"Kit de jardinería",precio:150,imagen:"https://i.postimg.cc/jjTGbLFH/image.png",sector:"Primavera"},
