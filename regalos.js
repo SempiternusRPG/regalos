@@ -37,8 +37,10 @@
 {nombre:"Algodón de azúcar",precio:50,imagen:"https://i.postimg.cc/qvYSfyY5/algodon.png",sector:"Alimentos"},
 {nombre:"Palomitas de maíz",precio:50,imagen:"https://i.postimg.cc/ZnTDPcB0/paloimitas.png",sector:"Alimentos"},
 {nombre:"Panqueques",precio:100,imagen:"https://i.imgur.com/JJc7RtS.png",sector:"Alimentos"},
-{nombre:"Galletas en forma de corazón",precio:150,imagen:"   https://i.imgur.com/hsRxWmm.png",sector:"Alimentos"},
-
+{nombre:"Galletas en forma de corazón",precio:150,imagen:"https://i.imgur.com/hsRxWmm.png",sector:"Alimentos"},
+{nombre:"Rollo de canela",precio:75,imagen:"https://i.imgur.com/pBkIQzy.png",sector:"Alimentos"},
+{nombre:"Tarta de manzana",precio:100,imagen:"https://i.imgur.com/OlrBJVS.png",sector:"Alimentos"},
+{nombre:"Mermelada artesanal",precio:100,imagen:"https://i.imgur.com/1QmsOAr.png",sector:"Alimentos"},
 
 {nombre:"Zumo",precio:50,imagen:"https://2img.net/i.imgur.com/XupzqnT.png",sector:"Bebidas"},
 {nombre:"Cerveza",precio:100,imagen:"https://2img.net/i.imgur.com/GRq45gk.png",sector:"Bebidas"},
@@ -49,7 +51,7 @@
 {nombre:"Akevitt",precio:100,imagen:"https://i.imgur.com/oB87BEl.png",sector:"Bebidas"},
 {nombre:"Batido",precio:50,imagen:"https://2img.net/i.imgur.com/L3EDHr5.png",sector:"Bebidas"},
 {nombre:"Cafe",precio:50,imagen:"https://2img.net/i.imgur.com/TisWwvp.png",sector:"Bebidas"},
-{nombre:"Té ",precio:50,imagen:"https://2img.net/i.imgur.com/n3N7HWc.png",sector:"Bebidas"},
+{nombre:"Té",precio:50,imagen:"https://2img.net/i.imgur.com/n3N7HWc.png",sector:"Bebidas"},
 {nombre:"Chocolate caliente",precio:100,imagen:"https://2img.net/i.imgur.com/lz0ZlYx.png",sector:"Bebidas"},
 {nombre:"Limonada",precio:50,imagen:"https://2img.net/i.imgur.com/GOOd3nt.png",sector:"Bebidas"},
 {nombre:"Champagne",precio:100,imagen:"https://i.postimg.cc/ykGhC1NM/Champagne.png",sector:"Bebidas"},
@@ -66,6 +68,10 @@
 {nombre:"Té de burbujas",precio:100,imagen:"https://2img.net/i.imgur.com/ncTP0xx.png",sector:"Bebidas"},
 {nombre:"Refresco",precio:50,imagen:"https://i.postimg.cc/FzDCTL3C/refresco.png",sector:"Bebidas"},
 {nombre:"Soju",precio:100,imagen:"https://i.imgur.com/F4aVAOo.png",sector:"Bebidas"},
+{nombre:"Mocktail",precio:75,imagen:"https://i.imgur.com/uZGfcIU.png",sector:"Bebidas"},
+{nombre:"Tequila",precio:200,imagen:"https://i.imgur.com/nvCY0Ta.png",sector:"Bebidas"},
+{nombre:"Vodka",precio:200,imagen:"https://i.imgur.com/JSqqHvU.png",sector:"Bebidas"},
+{nombre:"Juleøl",precio:75,imagen:"https://i.imgur.com/g1JlECy.png",sector:"Bebidas"},
 
 {nombre:"Ticket de avión",precio:300,imagen:"https://2img.net/i.imgur.com/hCTn9aY.png",sector:"entretenimiento"},
 {nombre:"Paseo en barco",precio:300,imagen:"https://2img.net/i.imgur.com/kDcfpRv.png",sector:"entretenimiento"},
@@ -98,6 +104,7 @@
 {nombre:"Salida al club/discoteca",precio:100,imagen:"https://2img.net/i.imgur.com/kEU0myt.png",sector:"entretenimiento"},
 {nombre:"Salida al parque acuático",precio:100,imagen:"https://2img.net/i.imgur.com/86qrS3p.png",sector:"entretenimiento"},
 {nombre:"Invitaciones de boda",precio:50,imagen:"https://i.postimg.cc/MKwzN2RS/tarjetaboda.png",sector:"entretenimiento"},
+{nombre:"Entrada para Stand-up",precio:150,imagen:"https://i.imgur.com/dLU781S.png",sector:"entretenimiento"},
 
 
 {nombre:"Aretes 1",imagen:"https://2img.net/i.imgur.com/NGCmw6s.png",precio:150,sector:"Moda"},
@@ -145,6 +152,7 @@
 {nombre:"Chaqueta de cuero",imagen:"https://i.postimg.cc/7hbvSVZ5/chaquecuero.png",precio:150,sector:"Moda"},
 {nombre:"Scrunchie",imagen:"https://i.postimg.cc/1XQ1kwg9/scrunchie.png",precio:50,sector:"Moda"},
 {nombre:"Chanclas",imagen:"https://i.postimg.cc/sXq5sP7f/Chanclas.png",precio:100,sector:"Moda"},
+{nombre:"Botas de lluvia",imagen:"https://i.imgur.com/gsNJUty.png",precio:100,sector:"Moda"},
 
 {nombre:"Libros",precio:100,imagen:"https://2img.net/i.imgur.com/jTc6oLB.png",sector:"Juegos"},
 {nombre:"Juego de mesa",precio:100,imagen:"https://2img.net/i.imgur.com/mkncTQ5.png",sector:"Juegos"},
@@ -178,7 +186,9 @@
 {nombre:"Juego de trivia",precio:50,imagen:"https://i.postimg.cc/t4YYYWL1/image.png",sector:"Juegos"},
 {nombre:"Set de magia",precio:150,imagen:"https://i.postimg.cc/s25fhcKQ/image.png",sector:"Juegos"},
 {nombre:"Futbolín",precio:300,imagen:"https://i.postimg.cc/KKXQL2s0/futbolin.png",sector:"Juegos"},
-
+{nombre:"Jenga",precio:50,imagen:"https://i.imgur.com/hrQQeOj.png",sector:"Juegos"},
+{nombre:"Bingo",precio:100,imagen:"https://i.imgur.com/sVRc9wz.png",sector:"Juegos"},
+{nombre:"Caleidoscopio",precio:75,imagen:"https://i.imgur.com/Fv22geg.png",sector:"Juegos"},
 
 {nombre:"Taza",precio:100,imagen:"https://2img.net/i.imgur.com/aRriRe3.png",sector:"Hogar"},
 {nombre:"Vela aromática",precio:100,imagen:"https://i.imgur.com/X2HlzCv.png",sector:"Hogar"},
@@ -204,6 +214,9 @@
 {nombre:"Reloj vintage",precio:150,imagen:"https://i.postimg.cc/9FPBL5M8/image.png",sector:"Hogar"},
 {nombre:"Jarrón",precio:50,imagen:"https://i.postimg.cc/T1JWJx9Y/image.png",sector:"Hogar"},
 {nombre:"Tocadiscos",precio:200,imagen:"https://i.postimg.cc/Mvv5XDYq/Tocadiscos.png",sector:"Hogar"},
+{nombre:"Cojines",precio:100,imagen:"https://i.imgur.com/AMAqM55.png",sector:"Hogar"},
+{nombre:"Cafetera italiana",precio:200,imagen:"https://i.imgur.com/f9FMbEh.png",sector:"Hogar"},
+{nombre:"Terrario",precio:100,imagen:"https://i.imgur.com/QWfHF32.png",sector:"Hogar"},
 
 
 {nombre:"Cigarros",precio:100,imagen:"https://2img.net/i.imgur.com/zkvQ2lV.png",sector:"Objetos"},
@@ -255,6 +268,11 @@
 {nombre:"Vaso de vidrio con tapa",precio:100,imagen:"https://i.imgur.com/5LMVe94.png",sector:"Objetos"},
 {nombre:"Petaca",precio:150,imagen:"https://i.postimg.cc/gJ3fHjgh/Petaca.png",sector:"Objetos"},
 {nombre:"Corn Dolly",precio:100,imagen:"https://i.imgur.com/i5ZYlIV.png",sector:"Objetos"},
+{nombre:"Ocarina",precio:100,imagen:"https://i.imgur.com/PqpQpAB.png",sector:"Objetos"},
+{nombre:"Armónica",precio:75,imagen:"https://i.imgur.com/CwRdtXz.png",sector:"Objetos"},
+{nombre:"Ukelele",precio:150,imagen:"https://i.imgur.com/NPpBU7c.png",sector:"Objetos"},
+{nombre:"Caballete",precio:150,imagen:"https://i.imgur.com/UI5ovsm.png",sector:"Objetos"},
+{nombre:"Radio",precio:150,imagen:"https://i.imgur.com/Y6KxPVQ.png",sector:"Objetos"},
 
 
 {nombre:"Auto",precio:1000,imagen:"https://i.postimg.cc/prB6y42c/3.png",sector:"Movilidad"},
@@ -298,6 +316,7 @@
 {nombre:"Tableta gráfica",precio:350,imagen:"https://i.postimg.cc/v1dtqdw6/Tableta-grafica.png",sector:"Tecnología"},
 {nombre:"Cámara polaroid",precio:500,imagen:"https://i.postimg.cc/LqRL26br/Polaroid.png",sector:"Tecnología"},
 {nombre:"Cámara desechable",precio:100,imagen:"https://i.postimg.cc/6q0gFSJq/cam-dese.png",sector:"Tecnología"},
+{nombre:"Dron",precio:350,imagen:"https://i.imgur.com/Ian6SPD.png",sector:"Tecnología"},
 
 {nombre:"Mat",precio:100,imagen:"https://2img.net/i.imgur.com/9qZeKtn.png",sector:"Deportes"},
 {nombre:"Pesas",precio:100,imagen:"https://2img.net/i.imgur.com/w2S4OEM.png",sector:"Deportes"},
@@ -327,6 +346,7 @@
 {nombre:"Cronómetro",precio:50,imagen:"https://i.postimg.cc/phWYvYds/Cronometro.png",sector:"Deportes"},
 {nombre:"Arco",precio:150,imagen:"https://i.postimg.cc/pr9wYv6q/image.png",sector:"Deportes"},
 {nombre:"Tabla de snowboard",precio:100,imagen:"https://i.postimg.cc/Jz39QPpb/snowboard.png",sector:"Deportes"},
+{nombre:"Casco",precio:150,imagen:"https://i.imgur.com/YeNbh0H.png",sector:"Deportes"},
 
 
 {nombre:"Premios",precio:50,imagen:"https://2img.net/i.imgur.com/3IDo4Vr.png",sector:"Mascotas"},
@@ -367,6 +387,12 @@
 {nombre:"Corona de navidad",precio:50,imagen:"https://2img.net/i.imgur.com/4IL9rHk.png",sector:"Navidad"},
 {nombre:"Cascanueces",precio:50,imagen:"https://i.postimg.cc/XqL8qb5z/image.png",sector:"Navidad"},
 {nombre:"Calendario adviento",precio:500,imagen:"https://i.postimg.cc/NjSx5bKd/image.png",sector:"Navidad"},
+{nombre:"Julenissen",precio:100,imagen:"https://i.imgur.com/UiJKTkB.png",sector:"Navidad"},
+{nombre:"Nisse",precio:50,imagen:"https://i.imgur.com/afYF3v2.png",sector:"Navidad"},
+{nombre:"Julestjerne",precio:50,imagen:"https://i.imgur.com/YVGyrU9.png",sector:"Navidad"},
+{nombre:"Carbón",precio:50,imagen:"https://i.imgur.com/CqXgNWM.png",sector:"Navidad"},
+{nombre:"Carbón",precio:150,imagen:"https://i.imgur.com/N3A9UQC.png",sector:"Navidad"},
+{nombre:"Ticket para el Fløibanen nocturno",precio:200,imagen:"https://i.imgur.com/YoBYWu7.png",sector:"Navidad"},
 
 {nombre:"Kit de jardinería",precio:150,imagen:"https://i.postimg.cc/jjTGbLFH/image.png",sector:"Primavera"},
 {nombre:"Comedero para aves",precio:150,imagen:"https://i.postimg.cc/ZRRsb3Fn/image.png",sector:"Primavera"},
@@ -456,6 +482,8 @@
 {nombre:"Kit de tejido",precio:100,imagen:"https://i.postimg.cc/jjYwmCFW/image.png",sector:"Kits"},
 {nombre:"Kit de arquería",precio:200,imagen:"https://i.postimg.cc/zbQybJxW/Kit-de-arqueria.png",sector:"Kits"},
 {nombre:"Kit de relajación",precio:200,imagen:"https://i.postimg.cc/85g4nSsc/image.png",sector:"Kits"},
+{nombre:"Kit de coctelería",precio:150,imagen:"https://i.imgur.com/BohbIMR.png",sector:"Kits"},
+{nombre:"Kit de origami",precio:100,imagen:"https://i.imgur.com/INHTa8o.png",sector:"Kits"},
 
 {nombre:"Mini drakkar tallado",precio:100,imagen:"https://i.postimg.cc/4dPC6q2q/Drakkar.png",sector:"Souvenirs"},
 {nombre:"Amuleto vikingo",precio:100,imagen:"https://i.postimg.cc/0bRHR0HM/Amuleto-vikingo.png",sector:"Souvenirs"},
@@ -475,5 +503,7 @@
 {nombre:"Mjolnir",precio:150,imagen:"https://i.postimg.cc/CB1sgxkV/Mjolnir.png",sector:"Souvenirs"},
 {nombre:"Vegvísir",precio:100,imagen:"https://i.postimg.cc/VrVBLPWg/Vegvisir.png",sector:"Souvenirs"},
 {nombre:"Cuervo tallado a mano",precio:200,imagen:"https://i.postimg.cc/WtdwYtsz/Cuervo-tallado-a-mano.png",sector:"Souvenirs"},
+{nombre:"Troll tallado",precio:100,imagen:"https://i.imgur.com/K0HQXVV.png",sector:"Souvenirs"},
+{nombre:"Bandera",precio:100,imagen:"https://i.imgur.com/JhbTaRx.png",sector:"Souvenirs"},
 
 ]
