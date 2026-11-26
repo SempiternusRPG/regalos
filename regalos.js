@@ -153,6 +153,11 @@
 {nombre:"Scrunchie",imagen:"https://i.postimg.cc/1XQ1kwg9/scrunchie.png",precio:50,sector:"Moda"},
 {nombre:"Chanclas",imagen:"https://i.postimg.cc/sXq5sP7f/Chanclas.png",precio:100,sector:"Moda"},
 {nombre:"Botas de lluvia",imagen:"https://i.imgur.com/gsNJUty.png",precio:100,sector:"Moda"},
+{nombre:"Lencería",imagen:"https://i.imgur.com/EypuKil.png",precio:150,sector:"Moda"},
+{nombre:"Juego de batas",imagen:"https://i.imgur.com/rOzv7c1.png",precio:200,sector:"Moda"},
+{nombre:"Pantuflas",precio:75,imagen:"https://i.imgur.com/u5NjXVm.png",sector:"Moda"},
+
+   
 
 {nombre:"Libros",precio:100,imagen:"https://2img.net/i.imgur.com/jTc6oLB.png",sector:"Juegos"},
 {nombre:"Juego de mesa",precio:100,imagen:"https://2img.net/i.imgur.com/mkncTQ5.png",sector:"Juegos"},
@@ -217,6 +222,21 @@
 {nombre:"Cojines",precio:100,imagen:"https://i.imgur.com/AMAqM55.png",sector:"Hogar"},
 {nombre:"Cafetera italiana",precio:200,imagen:"https://i.imgur.com/f9FMbEh.png",sector:"Hogar"},
 {nombre:"Terrario",precio:100,imagen:"https://i.imgur.com/QWfHF32.png",sector:"Hogar"},
+{nombre:"Juego de sábanas",precio:200,imagen:"https://i.imgur.com/hzXv6g6.png",sector:"Hogar"},
+{nombre:"Juego de toallas",precio:100,imagen:"https://i.imgur.com/8uClHgx.png",sector:"Hogar"},
+{nombre:"Licuadora",precio:100,imagen:"https://i.imgur.com/OLV5GMJ.png",sector:"Hogar"},
+{nombre:"Florero",precio:50,imagen:"https://i.imgur.com/klyidDN.png",sector:"Hogar"},
+{nombre:"Reloj de pared",precio:50,imagen:"https://i.imgur.com/g59T1DD.png",sector:"Hogar"},
+{nombre:"Álbum de fotos",precio:75,imagen:"https://i.imgur.com/pKPViBS.png",sector:"Hogar"},
+{nombre:"Vajilla de porcelana",precio:300,imagen:"https://i.imgur.com/clybk6e.png",sector:"Hogar"},
+{nombre:"Juego de cubiertos",precio:150,imagen:"https://i.imgur.com/XWGOJja.png",sector:"Hogar"},
+{nombre:"Copas de vino",precio:100,imagen:"https://i.imgur.com/nBGsXvJ.png",sector:"Hogar"},
+{nombre:"Copas de champán",precio:100,imagen:"https://i.imgur.com/v93Oefr.png",sector:"Hogar"},
+{nombre:"Juego de tazas",precio:100,imagen:"https://i.imgur.com/8vmjKKo.png",sector:"Hogar"},
+{nombre:"Batería de cocina",precio:350,imagen:"https://i.imgur.com/pnwj4hP.png",sector:"Hogar"},
+{nombre:"Juego de cuchillos",precio:150,imagen:"https://i.imgur.com/NcybNEl.png",sector:"Hogar"},
+{nombre:"Juego de tablas de cortar",precio:75,imagen:"https://i.imgur.com/UcU5pvy.png",sector:"Hogar"},
+{nombre:"Decantador de vino",precio:50,imagen:"https://i.imgur.com/4tc6UiI.pngg",sector:"Hogar"},
 
 
 {nombre:"Cigarros",precio:100,imagen:"https://2img.net/i.imgur.com/zkvQ2lV.png",sector:"Objetos"},
@@ -484,6 +504,7 @@
 {nombre:"Kit de relajación",precio:200,imagen:"https://i.postimg.cc/85g4nSsc/image.png",sector:"Kits"},
 {nombre:"Kit de coctelería",precio:150,imagen:"https://i.imgur.com/BohbIMR.png",sector:"Kits"},
 {nombre:"Kit de origami",precio:100,imagen:"https://i.imgur.com/INHTa8o.png",sector:"Kits"},
+{nombre:"Kit para vino",precio:250,imagen:"https://i.imgur.com/uJdhYqf.png",sector:"Kits"},
 
 {nombre:"Mini drakkar tallado",precio:100,imagen:"https://i.postimg.cc/4dPC6q2q/Drakkar.png",sector:"Souvenirs"},
 {nombre:"Amuleto vikingo",precio:100,imagen:"https://i.postimg.cc/0bRHR0HM/Amuleto-vikingo.png",sector:"Souvenirs"},
