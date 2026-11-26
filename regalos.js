@@ -44,7 +44,7 @@
 
 {nombre:"Zumo",precio:50,imagen:"https://2img.net/i.imgur.com/XupzqnT.png",sector:"Bebidas"},
 {nombre:"Cerveza",precio:100,imagen:"https://2img.net/i.imgur.com/GRq45gk.png",sector:"Bebidas"},
-{nombre:"Vino",precio:100,imagen:"https://2img.net/i.imgur.com/5qc2fMK.png",sector:"Bebidas"},
+{nombre:"",precio:100,imagen:"https://2img.net/i.imgur.com/5qc2fMK.png",sector:"Bebidas"},
 {nombre:"Smoothie",precio:50,imagen:"https://2img.net/i.imgur.com/cb0DGum.png",sector:"Bebidas"},
 {nombre:"Kombucha",precio:50,imagen:"https://2img.net/i.imgur.com/1n3qlay.png",sector:"Bebidas"},
 {nombre:"Gløgg",precio:100,imagen:"https://2img.net/i.imgur.com/xSsCS9d.png",sector:"Bebidas"},
@@ -230,13 +230,13 @@
 {nombre:"Álbum de fotos",precio:75,imagen:"https://i.imgur.com/pKPViBS.png",sector:"Hogar"},
 {nombre:"Vajilla de porcelana",precio:300,imagen:"https://i.imgur.com/clybk6e.png",sector:"Hogar"},
 {nombre:"Juego de cubiertos",precio:150,imagen:"https://i.imgur.com/XWGOJja.png",sector:"Hogar"},
-{nombre:"Copas de vino",precio:100,imagen:"https://i.imgur.com/nBGsXvJ.png",sector:"Hogar"},
+{nombre:"Copas de ",precio:100,imagen:"https://i.imgur.com/nBGsXvJ.png",sector:"Hogar"},
 {nombre:"Copas de champán",precio:100,imagen:"https://i.imgur.com/v93Oefr.png",sector:"Hogar"},
 {nombre:"Juego de tazas",precio:100,imagen:"https://i.imgur.com/8vmjKKo.png",sector:"Hogar"},
 {nombre:"Batería de cocina",precio:350,imagen:"https://i.imgur.com/pnwj4hP.png",sector:"Hogar"},
 {nombre:"Juego de cuchillos",precio:150,imagen:"https://i.imgur.com/NcybNEl.png",sector:"Hogar"},
 {nombre:"Juego de tablas de cortar",precio:75,imagen:"https://i.imgur.com/UcU5pvy.png",sector:"Hogar"},
-{nombre:"Decantador de vino",precio:50,imagen:"https://i.imgur.com/4tc6UiI.pngg",sector:"Hogar"},
+{nombre:"Decantador de ",precio:50,imagen:"https://i.imgur.com/4tc6UiI.pngg",sector:"Hogar"},
 
 
 {nombre:"Cigarros",precio:100,imagen:"https://2img.net/i.imgur.com/zkvQ2lV.png",sector:"Objetos"},
@@ -467,7 +467,7 @@
 {nombre:"Peluche de felpa gigante",precio:400,imagen:"https://i.postimg.cc/jqJ22150/image.png",sector:"Sanvalentín"},
 {nombre:"Brazalete grabado",precio:300,imagen:"https://i.postimg.cc/9fMFh8SD/image.png",sector:"Sanvalentín"},
 {nombre:"Anillos grabados",precio:200,imagen:"https://i.postimg.cc/wBGxT58Z/image.png",sector:"Sanvalentín"},
-{nombre:"Degustación de vinos",precio:100,imagen:"https://i.postimg.cc/9FhmMFKY/image.png",sector:"Sanvalentín"},
+{nombre:"Degustación de s",precio:100,imagen:"https://i.postimg.cc/9FhmMFKY/image.png",sector:"Sanvalentín"},
 {nombre:"Globo en forma de corazón",precio:100,imagen:"https://i.postimg.cc/76z4HpNV/image.png",sector:"Sanvalentín"},
 {nombre:"Ramo de rosas",precio:100,imagen:"https://i.postimg.cc/VLmwwZ0J/image.png",sector:"Sanvalentín"},
 {nombre:"Caja de bombones",precio:100,imagen:"https://i.postimg.cc/vcp4YcwP/Caja-de-bombones.png",sector:"Sanvalentín"},
@@ -504,7 +504,7 @@
 {nombre:"Kit de relajación",precio:200,imagen:"https://i.postimg.cc/85g4nSsc/image.png",sector:"Kits"},
 {nombre:"Kit de coctelería",precio:150,imagen:"https://i.imgur.com/BohbIMR.png",sector:"Kits"},
 {nombre:"Kit de origami",precio:100,imagen:"https://i.imgur.com/INHTa8o.png",sector:"Kits"},
-{nombre:"Kit para vino",precio:250,imagen:"https://i.imgur.com/uJdhYqf.png",sector:"Kits"},
+{nombre:"Kit para vino",precio:250,imagen:"https://i.imgur.com/Q3zT24W.png",sector:"Kits"},
 
 {nombre:"Mini drakkar tallado",precio:100,imagen:"https://i.postimg.cc/4dPC6q2q/Drakkar.png",sector:"Souvenirs"},
 {nombre:"Amuleto vikingo",precio:100,imagen:"https://i.postimg.cc/0bRHR0HM/Amuleto-vikingo.png",sector:"Souvenirs"},
