@@ -44,7 +44,7 @@
 
 {nombre:"Zumo",precio:50,imagen:"https://2img.net/i.imgur.com/XupzqnT.png",sector:"Bebidas"},
 {nombre:"Cerveza",precio:100,imagen:"https://2img.net/i.imgur.com/GRq45gk.png",sector:"Bebidas"},
-{nombre:"",precio:100,imagen:"https://2img.net/i.imgur.com/5qc2fMK.png",sector:"Bebidas"},
+{nombre:"Vino",precio:100,imagen:"https://2img.net/i.imgur.com/5qc2fMK.png",sector:"Bebidas"},
 {nombre:"Smoothie",precio:50,imagen:"https://2img.net/i.imgur.com/cb0DGum.png",sector:"Bebidas"},
 {nombre:"Kombucha",precio:50,imagen:"https://2img.net/i.imgur.com/1n3qlay.png",sector:"Bebidas"},
 {nombre:"Gløgg",precio:100,imagen:"https://2img.net/i.imgur.com/xSsCS9d.png",sector:"Bebidas"},
