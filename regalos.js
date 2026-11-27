@@ -235,7 +235,7 @@
 {nombre:"Juego de tazas",precio:100,imagen:"https://i.imgur.com/8vmjKKo.png",sector:"Hogar"},
 {nombre:"Batería de cocina",precio:350,imagen:"https://i.imgur.com/pnwj4hP.png",sector:"Hogar"},
 {nombre:"Juego de cuchillos",precio:150,imagen:"https://i.imgur.com/NcybNEl.png",sector:"Hogar"},
-{nombre:"Juego de tablas de cortar",precio:75,imagen:"https://i.imgur.com/UcU5pvy.png",sector:"Hogar"},
+{nombre:"Juego de tablas de cortar",precio:75,imagen:"https://i.imgur.com/BfZVDSY.png",sector:"Hogar"},
 {nombre:"Decantador de vino",precio:50,imagen:"https://i.imgur.com/4tc6UiI.pngg",sector:"Hogar"},
 
 
