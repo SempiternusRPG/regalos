@@ -237,6 +237,8 @@
 {nombre:"Juego de cuchillos",precio:150,imagen:"https://i.imgur.com/NcybNEl.png",sector:"Hogar"},
 {nombre:"Juego de tablas de cortar",precio:75,imagen:"https://i.imgur.com/BfZVDSY.png",sector:"Hogar"},
 {nombre:"Decantador de vino",precio:50,imagen:"https://i.imgur.com/4tc6UiI.pngg",sector:"Hogar"},
+{nombre:"Ramo de lavanda",precio:100,imagen:"https://i.imgur.com/U1po9FS.png",sector:"Hogar"},
+{nombre:"Muñeca de Hada",precio:100,imagen:"https://i.imgur.com/2YLJp1I.png",sector:"Hogar"},
 
 
 {nombre:"Cigarros",precio:100,imagen:"https://2img.net/i.imgur.com/zkvQ2lV.png",sector:"Objetos"},
